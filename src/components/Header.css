@@ -490,3 +490,27 @@
   }
 }
 
+
+/* Telas médias (notebook pequeno / tablet deitado): menu mais compacto
+   para caber logo + menu + idiomas + busca sem passar da tela */
+@media (min-width: 860px) and (max-width: 1180px) {
+  .header-capsule {
+    gap: 14px;
+    padding: 8px 16px 8px 16px;
+  }
+
+  .nav-links {
+    gap: 2px;
+  }
+
+  .nav-item,
+  .nav-dropdown-btn {
+    font-size: 1.12rem;
+    letter-spacing: 1.2px;
+    padding: 6px 10px;
+  }
+
+  .language-switcher button {
+    font-size: 1.05rem;
+  }
+}

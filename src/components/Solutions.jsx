@@ -45,7 +45,7 @@ const Solutions = () => {
       title: 'AIR BIND',
       badge: 'Protocolo de Conectividade',
       image: airbindImg,
-      desc: 'Roteamento e agregação inteligente de múltiplos canais de comunicação com criptografia e baixa latência para operações críticas.',
+      desc: 'Garante a conectividade básica da aeronave por meio da transmissão em tempo real de telemetria e áudio da cabine.',
       features: ['Conexão híbrida robusta', 'Failover automático', 'Baixa latência'],
       href: 'https://wa.me/5534999793418?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20Air%20Bind%20para%20helic%C3%B3pteros.'
     },
@@ -97,7 +97,7 @@ const Solutions = () => {
       title: 'AIR BIND',
       badge: 'Protocolo de Conectividade',
       image: airbindImg,
-      desc: 'Roteamento e agregação inteligente de múltiplos canais de comunicação com criptografia e baixa latência.',
+      desc: 'Garante a conectividade básica da aeronave por meio da transmissão em tempo real de telemetria e áudio da cabine.',
       features: ['Conexão celular + satélite', 'Failover automático', 'Telemetria em tempo real'],
       link: '/solucoes/avioes#arquitetura'
     }

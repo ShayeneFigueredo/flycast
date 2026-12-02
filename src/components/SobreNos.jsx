@@ -1,4 +1,5 @@
-import React, { useEffect } from 'react';
+import React from 'react';
+import useScrollToHash from '../hooks/useScrollToHash';
 import { Link } from 'react-router-dom';
 import { 
   ArrowLeft, 
@@ -17,9 +18,7 @@ import helicopteroPoliciaImg from '../assets/helicoptero-policia-militar.png';
 import coltImg from '../assets/colt-img.webp';
 
 const SobreNos = () => {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+  useScrollToHash();
 
   return (
     <div className="sobre-page-wrapper">

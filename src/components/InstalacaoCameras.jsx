@@ -1,4 +1,5 @@
-import React, { useEffect } from 'react';
+import React from 'react';
+import useScrollToHash from '../hooks/useScrollToHash';
 import { Link } from 'react-router-dom';
 import { 
   ArrowLeft, 
@@ -20,9 +21,7 @@ import Header from './Header';
 import Partners from './Partners';
 
 const InstalacaoCameras = () => {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+  useScrollToHash();
 
   return (
     <div className="instalacao-page-wrapper">

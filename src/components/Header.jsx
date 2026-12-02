@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import logoHorizontal from '../assets/LOGO-HORIZONTAL.png';
+import SiteSearch from './SiteSearch';
 import './Header.css';
 
 const Header = () => {
@@ -160,6 +161,9 @@ const Header = () => {
             if (selectField) { selectField.value = 'es'; selectField.dispatchEvent(new Event('change')); }
           }} aria-label="Español">ES</button>
         </div>
+
+        {/* Busca por palavras-chave */}
+        <SiteSearch onOpen={() => { setMobileMenuOpen(false); setActiveDropdown(null); }} />
 
         {/* Mobile Toggle Button */}
         <button 

@@ -21,21 +21,25 @@ import AvioesPage from './components/AvioesPage';
 import SecretArchivePage from './components/SecretArchivePage';
 import NotFound from './components/NotFound';
 import RouteMeta from './components/RouteMeta';
+import useScrollToHash from './hooks/useScrollToHash';
 import Footer from './components/Footer';
 
-const LandingPage = () => (
-  <>
-    <Header />
-    <main>
-      <Hero />
-      <TeamTimeline />
-      <Solutions />
-      <Comparison />
-      {/* <CTABanner /> — oculto até termos o link de login do FlyHub */}
-      <Partners />
-    </main>
-  </>
-);
+const LandingPage = () => {
+  useScrollToHash();
+  return (
+    <>
+      <Header />
+      <main>
+        <Hero />
+        <TeamTimeline />
+        <Solutions />
+        <Comparison />
+        {/* <CTABanner /> — oculto até termos o link de login do FlyHub */}
+        <Partners />
+      </main>
+    </>
+  );
+};
 
 function App() {
   return (

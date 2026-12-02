@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
+import useScrollToHash from '../hooks/useScrollToHash';
 import { Link } from 'react-router-dom';
 import { 
   ArrowLeft, 
@@ -19,9 +20,7 @@ import painelHelicoptero from '../assets/painel-helicoptero-privado.png';
 const SetoresAtendidos = () => {
   const [activeStrip, setActiveStrip] = useState(0);
 
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+  useScrollToHash();
 
   const galleryImages = [
     {
